@@ -1,0 +1,16 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2055A8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F5FC"
+textColor = "#182B47"
+borderColor = "#D2DDEC"
+dataframeHeaderBackgroundColor = "#E9F1FC"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+headingFontSizes = ["34px", "26px", "21px", "17px", "15px", "13px"]
+headingFontWeights = [700, 650, 650, 600, 600, 600]

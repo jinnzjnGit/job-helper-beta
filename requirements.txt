@@ -1,0 +1,5 @@
+streamlit==1.57.0
+openai
+python-dotenv
+
+openpyxl>=3.1,<4
