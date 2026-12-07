@@ -5,4 +5,5 @@ __pycache__/
 *.pyc
 .venv/
 data/*.db*
-materials/
+materials/*
+!materials/00_空白模板_16列.xlsx
